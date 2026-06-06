@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Attendance Management System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero">
+        <p class="eyebrow">Basic Attendance Tracker</p>
+        <h1>Student Attendance Management System</h1>
+        <p class="hero-text">
+          Add students, mark attendance, and keep the data in your browser.
+        </p>
+      </section>
+
+      <section class="panel summary-panel">
+        <div>
+          <span class="summary-label">Total Students</span>
+          <strong id="totalCount">0</strong>
+        </div>
+        <div>
+          <span class="summary-label">Present</span>
+          <strong id="presentCount">0</strong>
+        </div>
+        <div>
+          <span class="summary-label">Absent</span>
+          <strong id="absentCount">0</strong>
+        </div>
+        <div>
+          <span class="summary-label">Attendance</span>
+          <strong id="attendanceRate">0%</strong>
+        </div>
+      </section>
+
+      <section class="panel">
+        <form id="studentForm" class="add-form">
+          <input id="studentName" type="text" placeholder="Enter student name" autocomplete="off" required />
+          <button type="submit">Add Student</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="table-header">
+          <h2>Students</h2>
+          <button id="resetBtn" type="button" class="secondary-btn">Reset Demo Data</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Present</th>
+                <th>Absent</th>
+                <th>Status</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="studentTable"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
